@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML | CET138 ePortfolio</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<nav class="custom-navbar">
+    <div class="site-container nav-container">
+        <a href="index.html" class="logo">Home</a>
+
+        <ul class="nav-links">
+            <li><a href="fullstack.html">Full Stack</a></li>
+            <li><a href="html.html">HTML</a></li>
+            <li><a href="css.html">CSS</a></li>
+            <li><a href="bootstrap.html">Bootstrap</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <h1 class="hero-title fade-up">HTML</h1>
+
+        <p class="hero-subtitle fade-up">
+            HyperText Markup Language (HTML) is the standard markup language used to create and structure content on web pages. It provides the foundation of every website by organising text, images, forms, tables and multimedia content.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2 class="section-title fade-up">What is HTML?</h2>
+
+        <div class="card fade-up">
+            <p>HTML stands for HyperText Markup Language. It is used to define the structure and content of a web page using elements known as tags.</p>
+
+            <p>HTML is not a programming language. Instead, it is a markup language that tells browsers how content should be organised and displayed.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">HTML Document Structure</h2>
+
+        <p class="section-subtitle fade-up">Every HTML page follows a standard structure.</p>
+
+        <div class="code-block fade-up">
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+&lt;head&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    Content goes here
+&lt;/body&gt;
+
+&lt;/html&gt;
+</pre>
+        </div>
+
+        <div class="card fade-up">
+            <p>The DOCTYPE declaration tells the browser that the document uses HTML5. The head section contains metadata, while the body contains the visible content displayed to users.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Semantic HTML</h2>
+
+        <div class="grid grid-2">
+
+            <div class="card fade-up">
+                <h3 class="card-title">Semantic Elements</h3>
+
+                <p>Semantic HTML uses meaningful tags that describe the purpose of content.</p>
+
+                <div class="badges">
+                    <span class="badge">header</span>
+                    <span class="badge">nav</span>
+                    <span class="badge">main</span>
+                    <span class="badge">section</span>
+                    <span class="badge">footer</span>
+                </div>
+            </div>
+
+            <div class="card fade-up">
+                <h3 class="card-title">Benefits</h3>
+
+                <p>Improves accessibility, search engine optimisation (SEO) and code readability.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<h2 class="section-title fade-up">Browser Structure Demonstration</h2>
+
+<p class="section-subtitle fade-up">This visual example demonstrates how semantic HTML elements organise a webpage.</p>
+<div class="html-structure fade-up">
+<div class="structure-box">&lt;header&gt;</div>
+<div class="structure-box">&lt;nav&gt;</div>
+<div class="structure-box">&lt;main&gt;</div>
+<div class="structure-box">&lt;article&gt;</div>
+<div class="structure-box">&lt;footer&gt;</div>
+</div>
+<div class="card fade-up">
+<p>Semantic elements help browsers, search engines and assistive technologies understand the purpose of webpage content more effectively.</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Visual Semantic Structure</h2>
+
+        <p class="section-subtitle fade-up">
+            The following demonstration shows how a typical webpage is organised using semantic HTML elements.
+        </p>
+
+        <div class="html-structure fade-up">
+            <div class="structure-box">&lt;header&gt;</div>
+            <div class="structure-box">&lt;nav&gt;</div>
+            <div class="structure-box">&lt;main&gt;</div>
+            <div class="structure-box">&lt;section&gt;</div>
+            <div class="structure-box">&lt;footer&gt;</div>
+        </div>
+
+        <div class="card fade-up">
+            <p>This structure improves accessibility, search engine optimisation and code maintainability. Semantic elements help both developers and browsers understand the purpose of different sections of a webpage.</p>
+        </div>
+
+        <div class="code-block fade-up">
+<pre>
+&lt;header&gt;
+    &lt;nav&gt;Navigation&lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;section&gt;
+        Content
+    &lt;/section&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    Footer Content
+&lt;/footer&gt;
+</pre>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">HTML Forms</h2>
+
+        <p class="section-subtitle fade-up">Forms allow users to enter and submit information.</p>
+
+        <div class="demo-box fade-up">
+
+            <form class="form-demo">
+                <label>Name</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Message</label>
+                <textarea rows="5" placeholder="Enter message"></textarea>
+
+                <button type="button" class="btn btn-primary">Submit</button>
+            </form>
+
+        </div>
+
+        <div class="code-block fade-up">
+<pre>
+&lt;form&gt;
+    &lt;input type="text"&gt;
+    &lt;input type="email"&gt;
+    &lt;textarea&gt;&lt;/textarea&gt;
+    &lt;button&gt;Submit&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">HTML Tables</h2>
+
+        <p class="section-subtitle fade-up">Tables organise information into rows and columns.</p>
+
+        <table class="demo-table fade-up">
+            <tr>
+                <th>Student</th>
+                <th>Module</th>
+                <th>Grade</th>
+            </tr>
+            <tr>
+                <td>Lionel Messi</td>
+                <td>CET138</td>
+                <td>78%</td>
+            </tr>
+            <tr>
+                <td>Kylian Mbappé</td>
+                <td>CET138</td>
+                <td>84%</td>
+            </tr>
+            <tr>
+                <td>Cristiano Ronaldo</td>
+                <td>CET138</td>
+                <td>72%</td>
+            </tr>
+        </table>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Accessibility in HTML</h2>
+
+        <div class="card fade-up">
+            <p>Accessibility ensures websites can be used by all individuals, including users with disabilities.</p>
+
+            <ul>
+                <li>Using semantic HTML elements.</li>
+                <li>Providing labels for forms.</li>
+                <li>Adding alt text to images.</li>
+                <li>Maintaining logical heading structures.</li>
+                <li>Supporting screen readers.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Real World Application</h2>
+
+        <div class="card fade-up">
+            <p>HTML is used in every website on the internet. E-commerce sites, university portals, news websites, social media platforms and online banking systems all rely on HTML to structure their content.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">What I Learned</h2>
+
+        <div class="card fade-up">
+            <p>Through learning HTML, I have gained an understanding of how web pages are structured using elements and tags. I have learned the importance of semantic HTML, accessibility and proper document structure when developing modern websites.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="page-navigation">
+            <a href="fullstack.html" class="btn btn-outline">← Full Stack</a>
+            <a href="css.html" class="btn btn-primary">Next: CSS →</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>CET138 Full Stack Development ePortfolio</p>
+        <p>Created by Utkarsha Shrestha</p>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript | CET138 ePortfolio</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<nav class="custom-navbar">
+    <div class="site-container nav-container">
+        <a href="index.html" class="logo">Home</a>
+
+        <ul class="nav-links">
+            <li><a href="fullstack.html">Full Stack</a></li>
+            <li><a href="html.html">HTML</a></li>
+            <li><a href="css.html">CSS</a></li>
+            <li><a href="bootstrap.html">Bootstrap</a></li>
+            <li><a href="javascript.html">JavaScript</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="container">
+        <h1 class="hero-title fade-up">JavaScript</h1>
+        <p class="hero-subtitle fade-up">JavaScript is a programming language used to create interactive and dynamic web pages. It enables websites to respond to user actions, manipulate content, and improve user experience.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">What is JavaScript?</h2>
+
+        <div class="card fade-up">
+            <p>JavaScript is one of the core web technologies alongside HTML and CSS.</p>
+            <p>HTML provides structure, CSS provides styling, and JavaScript provides interactivity and functionality.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">DOM (Document Object Model)</h2>
+
+        <div class="card fade-up">
+            <p>JavaScript interacts with HTML through the DOM, allowing dynamic updates without reloading the page.</p>
+            <p>This makes web pages interactive and responsive to user input.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Button Event Example</h2>
+
+        <div class="js-demo fade-up">
+
+            <button class="btn btn-primary" onclick="showGreeting()">Click Me</button>
+
+            <div id="greetingOutput" class="output-box">Output appears here</div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<h2 class="section-title fade-up">Working Example: Calculator</h2>
+
+<p class="section-subtitle fade-up">This demonstration performs arithmetic operations using JavaScript.</p>
+
+<div class="calculator fade-up">
+
+<input type="number" id="calcNum1" class="demo-input" placeholder="First Number">
+<input type="number" id="calcNum2" class="demo-input" placeholder="Second Number">
+
+<div class="demo-buttons">
+    <button class="btn btn-primary" onclick="calculate('+')">+</button>
+    <button class="btn btn-primary" onclick="calculate('-')">−</button>
+    <button class="btn btn-primary" onclick="calculate('*')">×</button>
+    <button class="btn btn-primary" onclick="calculate('/')">÷</button>
+</div>
+
+<div id="calculatorOutput" class="output-box">Result appears here</div>
+
+</div>
+
+<div class="card fade-up">
+
+<p>The calculator retrieves user input, performs calculations and updates webpage content dynamically using JavaScript.</p>
+
+</div>
+
+</div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Counter Example</h2>
+
+        <div class="js-demo fade-up">
+
+            <div id="counterValue" class="counter-number">0</div>
+
+            <div class="demo-buttons">
+                <button class="btn btn-primary" onclick="increaseCounter()">Increase</button>
+                <button class="btn btn-outline" onclick="decreaseCounter()">Decrease</button>
+                <button class="btn btn-outline" onclick="resetCounter()">Reset</button>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Character Counter Example</h2>
+
+        <div class="js-demo fade-up">
+
+            <textarea id="charInput" class="demo-input" rows="5" placeholder="Start typing..." onkeyup="countCharacters()"></textarea>
+
+            <div id="charOutput" class="output-box">Characters: 0</div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">JavaScript Code Example</h2>
+
+        <div class="code-block fade-up">
+<pre>
+function showGreeting(){
+    document.getElementById("greetingOutput").textContent = "Hello World";
+}
+</pre>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Benefits of JavaScript</h2>
+
+        <div class="grid grid-3">
+
+            <div class="card fade-up">
+                <h3 class="card-title">Interactivity</h3>
+                <p>Responds to user actions in real time.</p>
+            </div>
+
+            <div class="card fade-up">
+                <h3 class="card-title">Dynamic Content</h3>
+                <p>Updates content without page reloads.</p>
+            </div>
+
+            <div class="card fade-up">
+                <h3 class="card-title">Better UX</h3>
+                <p>Improves engagement and usability.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">Real World Applications</h2>
+
+        <div class="card fade-up">
+            <p>JavaScript is used in banking systems, social media platforms, e-commerce websites, streaming services, and modern web applications.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title fade-up">What I Learned</h2>
+
+        <div class="card fade-up">
+            <p>Through learning JavaScript, I understand how websites become interactive and dynamic.</p>
+            <p>I learned DOM manipulation, event handling, and real-time updates using JavaScript functions.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="page-navigation">
+            <a href="bootstrap.html" class="btn btn-outline">← Bootstrap</a>
+            <a href="index.html" class="btn btn-primary">Back to Home →</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>CET138 Full Stack Development ePortfolio</p>
+        <p>Created by Utkarsha Shrestha</p>
+    </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
